@@ -1,6 +1,8 @@
-target/
-*.class
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
 .idea/
-*.iml
 .vscode/
 .DS_Store
